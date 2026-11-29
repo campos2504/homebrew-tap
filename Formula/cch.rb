@@ -1,7 +1,6 @@
 class Cch < Formula
-  desc "Switch Claude Code accounts without logging in again, keeping the same conversation"
+  desc "Switch Claude Code accounts without re-login, keeping the conversation"
   homepage "https://github.com/campos2504/cch"
-  version "0.5.2"
   license "MIT"
 
   on_macos do
