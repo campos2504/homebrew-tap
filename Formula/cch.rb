@@ -5,23 +5,23 @@ class Cch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.1/cch-aarch64-apple-darwin.tar.gz"
-      sha256 "92f3c34a02aaeaa1cbed7da666f18368bc95b075dede49b3481757ca9fe2c11a"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.2/cch-aarch64-apple-darwin.tar.gz"
+      sha256 "59af3dc5f7200abbd228632585684bd8e939e12e80019b0f7d454cf11f596fad"
     end
     on_intel do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.1/cch-x86_64-apple-darwin.tar.gz"
-      sha256 "a86b6ed1b4822b426842b63bca1c7d4a7da410650f3d52ebf8859a850d900b4f"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.2/cch-x86_64-apple-darwin.tar.gz"
+      sha256 "865ce33308e7bd680787f51f93a03fa9cdead72eaa53154a6c621d2c3251210e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.1/cch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f05b390d3da9519bd68bd35cbb785f6049fb3031d6c67574f58357bda1f8d427"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.2/cch-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6b69486679d2e7b81079d914dc81e9a6b9c0b6ff78f6192cba48c4a9f7e7e57e"
     end
     on_intel do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.1/cch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d7ba1d1f96e01d18a7c5e6b9bb29666d30c82e37f39b24c41df9ddb46f47251f"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.2/cch-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5279ae985625436cd2120104cfa6a36f43db38d2a1988d03805d70b7df3377f7"
     end
   end
 
@@ -35,7 +35,6 @@ class Cch < Formula
       cch needs Claude Code (`claude`) on your PATH.
       Register your accounts with:
         cch add 1
-      Note: on macOS, Claude Code keeps logins in the Keychain, which cch does not read yet.
     EOS
   end
 
