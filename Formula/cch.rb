@@ -5,23 +5,23 @@ class Cch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.3/cch-aarch64-apple-darwin.tar.gz"
-      sha256 "98fd2ed1756a86de46d875e77aa330e730917033426a63f72a46af6eebb20ee9"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.4/cch-aarch64-apple-darwin.tar.gz"
+      sha256 "60577d8f3f3ac7f0d1b219620fa011194420fe6dca9cb1aea9457cd51c4c4a9f"
     end
     on_intel do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.3/cch-x86_64-apple-darwin.tar.gz"
-      sha256 "1d621089dcdbe2301a16d206cbe2afcd4cb1e378181c1f5ff5506bdfa9afe302"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.4/cch-x86_64-apple-darwin.tar.gz"
+      sha256 "5b5fb397ca563adc696d99c786b3b20d386cd80af82f41aa92e9e1069e0d3e59"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.3/cch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5dd9a4c454f80acf9418f2c0a5c35cfbef11a085b0c3593a8198539e068f1a38"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.4/cch-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b057d8cc618fa4561c00d7936115511f1c645675927a81269268ce28d93ab8f1"
     end
     on_intel do
-      url "https://github.com/campos2504/cch/releases/download/v0.7.3/cch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "34f72777594cdea83c4f0a8b3fa2419c67a371481296522ad9c7d11908324102"
+      url "https://github.com/campos2504/cch/releases/download/v0.7.4/cch-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c2ec3fb490db951d858beacd17d9fb15bd971ae69c0a1b3a8e9f95c15b0ed8b5"
     end
   end
 
