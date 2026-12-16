@@ -1,6 +1,6 @@
 cask "aurora-player" do
-  version "0.1.1"
-  sha256 "6c247e78d9e1f75cd790aafbca720ff66dc10b504cd62650fc01bc71e6a3907c"
+  version "0.1.2"
+  sha256 "4f0a109e9e502a0befbe7295361d615b72f9730d85be930775bd34106ca02f2c"
 
   url "https://github.com/campos2504/aurora-player/releases/download/v#{version}/Aurora-#{version}-macOS-universal.dmg"
   name "Aurora"
