@@ -9,23 +9,23 @@ class AuroraPlayer < Formula
     # Not installable here (`depends_on :linux`; use the cask): these URLs only keep the
     # formula loadable on macOS.
     on_arm do
-      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.3/Aurora-0.1.3-Linux-aarch64.tar.gz"
-      sha256 "82d7cf1dcd1b44fd1bacd904eda163181a8a0b8bd8cce574bfb9062c32658aa9"
+      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.4/Aurora-0.1.4-Linux-aarch64.tar.gz"
+      sha256 "dfbef8a3758dc4856274fc808be998ceadabf64cffc0fc5941bcacd66e462828"
     end
     on_intel do
-      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.3/Aurora-0.1.3-Linux-x86_64.tar.gz"
-      sha256 "e04acc74bbc279d8954844b5855831e5c0f2715d0b190b5e2336ce57302a47cd"
+      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.4/Aurora-0.1.4-Linux-x86_64.tar.gz"
+      sha256 "cdaa8baea4a86e73acaec7ce9e1c27d9dc175ea3b24a09ba02f13719c2d3e4ce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.3/Aurora-0.1.3-Linux-aarch64.tar.gz"
-      sha256 "82d7cf1dcd1b44fd1bacd904eda163181a8a0b8bd8cce574bfb9062c32658aa9"
+      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.4/Aurora-0.1.4-Linux-aarch64.tar.gz"
+      sha256 "dfbef8a3758dc4856274fc808be998ceadabf64cffc0fc5941bcacd66e462828"
     end
     on_intel do
-      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.3/Aurora-0.1.3-Linux-x86_64.tar.gz"
-      sha256 "e04acc74bbc279d8954844b5855831e5c0f2715d0b190b5e2336ce57302a47cd"
+      url "https://github.com/campos2504/aurora-player/releases/download/v0.1.4/Aurora-0.1.4-Linux-x86_64.tar.gz"
+      sha256 "cdaa8baea4a86e73acaec7ce9e1c27d9dc175ea3b24a09ba02f13719c2d3e4ce"
     end
   end
 
